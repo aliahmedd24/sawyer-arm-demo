@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>cu_sawyer_bringup</name>
+  <version>0.0.0</version>
+  <description>The cu_sawyer_bringup package</description>
+  <maintainer email="migoerner@constructor.university">Michael Goerner</maintainer>
+  <license>BSD</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>cu_sawyer_support</depend>
+  <depend>intera_interface</depend>
+  <depend>sawyer_description</depend>
+  <depend>tts_piper</depend>
+</package>
